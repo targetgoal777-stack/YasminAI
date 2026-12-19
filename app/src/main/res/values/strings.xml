@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Yasmin AI</string>
+    <string name="a11y_description">Yasmin AI sirf aapke explicitly allow kiye hue navigation actions (Back, Home, Recents, Notifications) perform karti hai. Ye screen ka content, passwords ya OTP kabhi nahi padhti.</string>
+</resources>

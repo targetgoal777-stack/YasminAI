@@ -1,0 +1,10 @@
+.venv/
+.gradle/
+local.properties
+.env
+app/build/
+build/
+*.jks
+*.keystore
+buildozer.spec
+.github/workflows/android.yml
